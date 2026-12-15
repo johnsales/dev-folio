@@ -1,1 +1,7 @@
 node_modules
+
+# Next.js build output/cache
+.next/
+
+# macOS
+.DS_Store
