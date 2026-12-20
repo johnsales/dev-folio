@@ -5,7 +5,7 @@ import { motion, useInView } from 'framer-motion'
 const groups = [
   {
     label: 'Languages',
-    items: ['Java', 'JavaScript', 'TypeScript', 'C#', 'Python', 'Bash / Linux'],
+    items: ['Java', 'JavaScript', 'TypeScript', 'C#', 'Bash / Linux'],
   },
   {
     label: 'Frameworks & Libraries',
@@ -17,7 +17,7 @@ const groups = [
   },
   {
     label: 'Databases & Messaging',
-    items: ['CockroachDB', 'Redis', 'PostgreSQL', 'SQL Server', 'NoSQL', 'RabbitMQ'],
+    items: ['Spanner', 'CockroachDB', 'Redis', 'PostgreSQL', 'SQL Server', 'NoSQL', 'RabbitMQ'],
   },
   {
     label: 'APIs & Architecture',
